@@ -2,7 +2,7 @@
    Estado de cada sendero según el formulario de registro de trekking del Parque,
    y la estructura del formulario para abrirlo ya completado (FORMULARIO). */
 const ESTADO = {
- "actualizado": "2026-12-04T09:32:46.657Z",
+ "actualizado": "2026-12-04T20:29:48.864Z",
  "fuente": "https://forms.gle/sGNVrn7DmpEjfmNf9",
  "entradas": {
   "5 Lagunas (Colonia Suiza- Pampa Linda)": {
@@ -238,8 +238,8 @@ const ESTADO = {
    "motivo": ""
   },
   "López - Laguna Negra": {
-   "estado": "cerrado",
-   "motivo": "SENDERO CERRADO"
+   "estado": "habilitado",
+   "motivo": ""
   },
   "López por Palotinos": {
    "estado": "cerrado",
@@ -350,8 +350,8 @@ const ESTADO = {
    "motivo": ""
   },
   "Refugio Frey por el FILO": {
-   "estado": "cerrado",
-   "motivo": "SENDERO CERRADO"
+   "estado": "habilitado",
+   "motivo": ""
   },
   "Refugio López": {
    "estado": "habilitado",
