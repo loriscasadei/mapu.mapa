@@ -2,7 +2,7 @@
    Estado de cada sendero según el formulario de registro de trekking del Parque,
    y la estructura del formulario para abrirlo ya completado (FORMULARIO). */
 const ESTADO = {
- "actualizado": "2026-12-06T11:32:49.714Z",
+ "actualizado": "2026-12-07T02:20:16.688Z",
  "fuente": "https://forms.gle/sGNVrn7DmpEjfmNf9",
  "entradas": {
   "5 Lagunas (Colonia Suiza- Pampa Linda)": {
@@ -278,8 +278,8 @@ const ESTADO = {
    "motivo": ""
   },
   "Mirador del Valle": {
-   "estado": "cerrado",
-   "motivo": "SENDERO CERRADO"
+   "estado": "habilitado",
+   "motivo": ""
   },
   "Mirador Glaciar Castaño Overo": {
    "estado": "habilitado",
