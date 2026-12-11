@@ -2,7 +2,7 @@
    Estado de cada sendero según el formulario de registro de trekking del Parque,
    y la estructura del formulario para abrirlo ya completado (FORMULARIO). */
 const ESTADO = {
- "actualizado": "2026-12-11T05:32:01.765Z",
+ "actualizado": "2026-12-11T23:02:01.438Z",
  "fuente": "https://forms.gle/sGNVrn7DmpEjfmNf9",
  "entradas": {
   "5 Lagunas (Colonia Suiza- Pampa Linda)": {
@@ -146,8 +146,8 @@ const ESTADO = {
    "motivo": ""
   },
   "Cerro Volcanico": {
-   "estado": "cerrado",
-   "motivo": "SENDERO CERRADO"
+   "estado": "habilitado",
+   "motivo": "SENDERO DE MUY ALTA DIFICULTAD, SÓLO CON GUÍA DE TREKKING HABILITADO"
   },
   "Filo de Catedral-V° Rucaco- Jakob": {
    "estado": "habilitado",
@@ -302,8 +302,8 @@ const ESTADO = {
    "motivo": ""
   },
   "Paso Vuriloches": {
-   "estado": "cerrado",
-   "motivo": "SENDERO CERRADO"
+   "estado": "habilitado",
+   "motivo": "SENDERO DE MUY ALTA DIFICULTAD, SÓLO CON GUÍA DE TREKKING HABILITADO"
   },
   "Peninsula de Quetrihue - Parque Nacional Los Arrayanes": {
    "estado": "habilitado",
@@ -382,8 +382,8 @@ const ESTADO = {
    "motivo": ""
   },
   "Refugio Viejo Tronador": {
-   "estado": "cerrado",
-   "motivo": "SENDERO CERRADO"
+   "estado": "habilitado",
+   "motivo": "SENDERO DE MUY ALTA DIFICULTAD, SÓLO CON GUÍA DE TREKKING HABILITADO"
   },
   "Río Manso (entre pasarelas)": {
    "estado": "habilitado",
