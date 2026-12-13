@@ -2,7 +2,7 @@
    Estado de cada sendero según el formulario de registro de trekking del Parque,
    y la estructura del formulario para abrirlo ya completado (FORMULARIO). */
 const ESTADO = {
- "actualizado": "2026-12-13T05:51:50.261Z",
+ "actualizado": "2026-12-13T21:04:32.159Z",
  "fuente": "https://forms.gle/sGNVrn7DmpEjfmNf9",
  "entradas": {
   "5 Lagunas (Colonia Suiza- Pampa Linda)": {
@@ -394,8 +394,8 @@ const ESTADO = {
    "motivo": ""
   },
   "Steffen- Villegas (Huella Andina)": {
-   "estado": "cerrado",
-   "motivo": "SENDERO CERRADO"
+   "estado": "habilitado",
+   "motivo": ""
   },
   "Totoras (Isla Victoria)": {
    "estado": "habilitado",
