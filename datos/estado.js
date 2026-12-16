@@ -2,7 +2,7 @@
    Estado de cada sendero según el formulario de registro de trekking del Parque,
    y la estructura del formulario para abrirlo ya completado (FORMULARIO). */
 const ESTADO = {
- "actualizado": "2026-12-16T05:42:00.845Z",
+ "actualizado": "2026-12-16T16:51:35.304Z",
  "fuente": "https://forms.gle/sGNVrn7DmpEjfmNf9",
  "entradas": {
   "5 Lagunas (Colonia Suiza- Pampa Linda)": {
@@ -106,8 +106,8 @@ const ESTADO = {
    "motivo": ""
   },
   "Cerro Falso Granítico": {
-   "estado": "cerrado",
-   "motivo": "SENDERO CERRADO"
+   "estado": "habilitado",
+   "motivo": ""
   },
   "Cerro Flores de León": {
    "estado": "habilitado",
