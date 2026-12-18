@@ -2,7 +2,7 @@
    Estado de cada sendero según el formulario de registro de trekking del Parque,
    y la estructura del formulario para abrirlo ya completado (FORMULARIO). */
 const ESTADO = {
- "actualizado": "2026-12-18T09:16:34.139Z",
+ "actualizado": "2026-12-18T17:29:59.897Z",
  "fuente": "https://forms.gle/sGNVrn7DmpEjfmNf9",
  "entradas": {
   "5 Lagunas (Colonia Suiza- Pampa Linda)": {
@@ -182,12 +182,12 @@ const ESTADO = {
    "motivo": ""
   },
   "Lago Frías - Pampa Linda": {
-   "estado": "habilitado",
-   "motivo": ""
+   "estado": "cerrado",
+   "motivo": "CERRADO POR DESBORDE DE ARROYO"
   },
   "Lago Frías - Refugio Rocca (Paso de las Nubes)": {
-   "estado": "habilitado",
-   "motivo": ""
+   "estado": "cerrado",
+   "motivo": "CERRADO POR DESBORDE DE ARROYO"
   },
   "Lago los Césares": {
    "estado": "habilitado",
@@ -202,20 +202,20 @@ const ESTADO = {
    "motivo": ""
   },
   "Laguna Ilón": {
-   "estado": "habilitado",
-   "motivo": ""
+   "estado": "cerrado",
+   "motivo": "CERRADO POR DESBORDE DE ARROYO"
   },
   "Laguna Ilón - Refugio Rocca (por paso La Marca)": {
-   "estado": "habilitado",
-   "motivo": ""
+   "estado": "cerrado",
+   "motivo": "CERRADO POR DESBORDE DE ARROYO"
   },
   "Laguna Ilón- Laguna Cretón": {
    "estado": "cerrado",
-   "motivo": "SENDERO CERRADO"
+   "motivo": "CERRADO POR DESBORDE DE ARROYO"
   },
   "Laguna Ilón- Ref. Rocca- Lago Frías": {
-   "estado": "habilitado",
-   "motivo": ""
+   "estado": "cerrado",
+   "motivo": "CERRADO POR DESBORDE DE ARROYO"
   },
   "Laguna Juventus": {
    "estado": "habilitado",
@@ -278,12 +278,12 @@ const ESTADO = {
    "motivo": ""
   },
   "Mirador del Valle": {
-   "estado": "habilitado",
-   "motivo": ""
+   "estado": "cerrado",
+   "motivo": "CERRADO POR DESBORDE DE ARROYO"
   },
   "Mirador Glaciar Castaño Overo": {
-   "estado": "habilitado",
-   "motivo": ""
+   "estado": "cerrado",
+   "motivo": "CERRADO POR DESBORDE DE ARROYO"
   },
   "Mireadores Península de Quetrihue": {
    "estado": "habilitado",
@@ -294,12 +294,12 @@ const ESTADO = {
    "motivo": ""
   },
   "Pampa Linda por Paso de las Nubes": {
-   "estado": "habilitado",
-   "motivo": ""
+   "estado": "cerrado",
+   "motivo": "CERRADO POR DESBORDE DE ARROYO"
   },
   "Pampa Linda- lago Frías": {
-   "estado": "habilitado",
-   "motivo": ""
+   "estado": "cerrado",
+   "motivo": "CERRADO POR DESBORDE DE ARROYO"
   },
   "Paso Vuriloches": {
    "estado": "habilitado",
@@ -358,8 +358,8 @@ const ESTADO = {
    "motivo": ""
   },
   "Refugio Otto Meiling": {
-   "estado": "habilitado",
-   "motivo": ""
+   "estado": "cerrado",
+   "motivo": "CERRADO POR DESBORDE DE ARROYO"
   },
   "Refugio Piedritas desde Catedral": {
    "estado": "habilitado",
@@ -370,8 +370,8 @@ const ESTADO = {
    "motivo": ""
   },
   "Refugio Rocca- Paso de las Nubes": {
-   "estado": "habilitado",
-   "motivo": ""
+   "estado": "cerrado",
+   "motivo": "CERRADO POR DESBORDE DE ARROYO"
   },
   "Refugio Velco": {
    "estado": "habilitado",
