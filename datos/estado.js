@@ -2,7 +2,7 @@
    Estado de cada sendero según el formulario de registro de trekking del Parque,
    y la estructura del formulario para abrirlo ya completado (FORMULARIO). */
 const ESTADO = {
- "actualizado": "2026-12-22T05:57:39.579Z",
+ "actualizado": "2026-12-22T20:43:20.914Z",
  "fuente": "https://forms.gle/sGNVrn7DmpEjfmNf9",
  "entradas": {
   "5 Lagunas (Colonia Suiza- Pampa Linda)": {
@@ -182,12 +182,12 @@ const ESTADO = {
    "motivo": ""
   },
   "Lago Frías - Pampa Linda": {
-   "estado": "cerrado",
-   "motivo": "CERRADO POR DESBORDE DE ARROYO"
+   "estado": "habilitado",
+   "motivo": ""
   },
   "Lago Frías - Refugio Rocca (Paso de las Nubes)": {
-   "estado": "cerrado",
-   "motivo": "CERRADO POR DESBORDE DE ARROYO"
+   "estado": "habilitado",
+   "motivo": ""
   },
   "Lago los Césares": {
    "estado": "habilitado",
@@ -214,8 +214,8 @@ const ESTADO = {
    "motivo": ""
   },
   "Laguna Ilón- Ref. Rocca- Lago Frías": {
-   "estado": "cerrado",
-   "motivo": "CERRADO POR DESBORDE DE ARROYO"
+   "estado": "habilitado",
+   "motivo": ""
   },
   "Laguna Juventus": {
    "estado": "habilitado",
@@ -294,12 +294,12 @@ const ESTADO = {
    "motivo": ""
   },
   "Pampa Linda por Paso de las Nubes": {
-   "estado": "cerrado",
-   "motivo": "CERRADO POR DESBORDE DE ARROYO"
+   "estado": "habilitado",
+   "motivo": ""
   },
   "Pampa Linda- lago Frías": {
-   "estado": "cerrado",
-   "motivo": "CERRADO POR DESBORDE DE ARROYO"
+   "estado": "habilitado",
+   "motivo": ""
   },
   "Paso Vuriloches": {
    "estado": "habilitado",
